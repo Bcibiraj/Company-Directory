@@ -1,0 +1,23 @@
+[
+  { "id": 1, "name": "Tech Solutions", "industry": "Software", "location": "Chennai" },
+  { "id": 2, "name": "Agro Farms Ltd", "industry": "Agriculture", "location": "Coimbatore" },
+  { "id": 3, "name": "Green Solar Pvt Ltd", "industry": "Energy", "location": "Bangalore" },
+  { "id": 4, "name": "Ocean Exporters", "industry": "Logistics", "location": "Mumbai" },
+  { "id": 5, "name": "FinTrust Bank", "industry": "Finance", "location": "Hyderabad" },
+  { "id": 6, "name": "Bright Electronics", "industry": "Electronics", "location": "Pune" },
+  { "id": 7, "name": "HealthCare Plus", "industry": "Healthcare", "location": "Delhi" },
+  { "id": 8, "name": "SkyHigh Aviation", "industry": "Aviation", "location": "Kolkata" },
+  { "id": 9, "name": "Mega Builders", "industry": "Construction", "location": "Ahmedabad" },
+  { "id": 10, "name": "AutoMotion Motors", "industry": "Automobile", "location": "Chennai" },
+  { "id": 11, "name": "EduSmart Solutions", "industry": "Education", "location": "Bangalore" },
+  { "id": 12, "name": "CyberSecure Pvt Ltd", "industry": "Software", "location": "Hyderabad" },
+  { "id": 13, "name": "Royal Textiles", "industry": "Textile", "location": "Tiruppur" },
+  { "id": 14, "name": "FreshFoods Market", "industry": "Retail", "location": "Kochi" },
+  { "id": 15, "name": "MediTech Pharma", "industry": "Pharmaceutical", "location": "Mumbai" },
+  { "id": 16, "name": "Quantum AI Labs", "industry": "Software", "location": "Bangalore" },
+  { "id": 17, "name": "Eco AgroTech", "industry": "Agriculture", "location": "Mysore" },
+  { "id": 18, "name": "SolarWave Energy", "industry": "Energy", "location": "Jaipur" },
+  { "id": 19, "name": "Global Freight Co", "industry": "Logistics", "location": "Chennai" },
+  { "id": 20, "name": "FinSecure Capital", "industry": "Finance", "location": "Mumbai" }
+
+]
